@@ -1,44 +1,44 @@
 {
-  "lastRun": "2026-12-07",
+  "lastRun": "2026-12-15",
   "sources": {
     "NHBRC \u2014 homepage / news block": {
-      "len": 1107656,
-      "hash": "1b82fedc67727c02",
-      "keywordHits": 31,
+      "len": 943366,
+      "hash": "04715419b8fee0d2",
+      "keywordHits": 29,
       "headlinesSample": [
-        "NHBRC",
-        "nhbrc"
+        "nhbrc",
+        "NHBRC"
       ],
       "url": "https://www.nhbrc.org.za/",
-      "fetchedAt": "2026-12-07",
+      "fetchedAt": "2026-12-15",
       "status": 200
     },
     "NHBRC \u2014 Publications": {
-      "len": 356196,
-      "hash": "332f080b20c0f008",
+      "len": 284465,
+      "hash": "f0f4820d1917e39f",
       "keywordHits": 80,
       "headlinesSample": [
-        "NHBRC",
-        "nhbrc"
+        "nhbrc",
+        "NHBRC"
       ],
       "url": "https://www.nhbrc.org.za/publications/",
-      "fetchedAt": "2026-12-07",
+      "fetchedAt": "2026-12-15",
       "status": 200
     },
     "Government Gazette \u2014 Subordinate Legislation index": {
-      "len": 81447,
-      "hash": "4db78a92e62cee2e",
-      "keywordHits": 39,
+      "len": 81974,
+      "hash": "635f1fb6a07f67ac",
+      "keywordHits": 40,
       "headlinesSample": [
         "Government Gazette"
       ],
       "url": "https://www.gov.za/documents/notices?keys=building+regulations",
-      "fetchedAt": "2026-12-07",
+      "fetchedAt": "2026-12-15",
       "status": 200
     },
     "SABS Webstore \u2014 SANS 10400 catalogue": {
-      "len": 200293,
-      "hash": "16275e38ca460325",
+      "len": 200277,
+      "hash": "f16ac600463a1b7d",
       "keywordHits": 63,
       "headlinesSample": [
         "SANS 10400",
@@ -46,16 +46,16 @@
         "national building regulation"
       ],
       "url": "https://store.sabs.co.za/sans-10400-the-application-of-the-national-building-regulations",
-      "fetchedAt": "2026-12-07",
+      "fetchedAt": "2026-12-15",
       "status": 200
     },
     "Engineering News \u2014 construction tag": {
-      "len": 409605,
-      "hash": "db0cadbb67b30665",
+      "len": 408984,
+      "hash": "e9223235bd8d497f",
       "keywordHits": 0,
       "headlinesSample": [],
       "url": "https://www.engineeringnews.co.za/page/construction",
-      "fetchedAt": "2026-12-07",
+      "fetchedAt": "2026-12-15",
       "status": 200
     },
     "sans10400.co.za blog index": {
@@ -63,11 +63,11 @@
       "hash": "de181ace23ff11b8",
       "keywordHits": 80,
       "headlinesSample": [
-        "nhbrc",
-        "sans10400"
+        "sans10400",
+        "nhbrc"
       ],
       "url": "https://www.sans10400.co.za/wp-sitemap-posts-post-1.xml",
-      "fetchedAt": "2026-12-07",
+      "fetchedAt": "2026-12-15",
       "status": 200
     },
     "Cape Town building plans page (LA reference)": {
